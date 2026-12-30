@@ -1,36 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>404 | Page not found</title>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;900&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
-  min-height:100vh;min-height:100svh;
-  display:grid;place-content:center;justify-items:center;gap:1.5rem;padding:1.5rem;
-  background:#000;color:#fff;text-align:center;
-  font-family:Unbounded,system-ui,sans-serif;
-}
-p{font-size:1rem;letter-spacing:.6em;margin-right:-.6em}
-h1{font-size:clamp(5rem,24vw,16rem);font-weight:900;line-height:1}
-a{
-  margin-top:1rem;padding:1rem 2rem;border:2px solid #fff;border-radius:99px;
-  color:#fff;text-decoration:none;font-size:.9rem;
-  transition:background-color .2s ease,color .2s ease,transform .16s cubic-bezier(.23,1,.32,1);
-}
-a:active{transform:scale(.97)}
-a:focus-visible{outline:2px solid #fff;outline-offset:4px}
-@media (hover:hover) and (pointer:fine){
-  a:hover{background:#fff;color:#000}
-}
-@media (prefers-reduced-motion:reduce){a{transition:none}}
-</style>
-</head>
-<body>
-  <p>ERROR</p>
-  <h1>404</h1>
-  <a href="/">Take me home</a>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 | Page not found</title>
+    <link rel="icon" type="image/jpeg" href="/favicon_portfolio.jpg" />
+    <link rel="apple-touch-icon" href="/favicon_portfolio.jpg" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        min-height: 100vh;
+        min-height: 100svh;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 1.5rem;
+        padding: 1.5rem;
+        background: #000;
+        color: #fff;
+        text-align: center;
+        font-family: Unbounded, system-ui, sans-serif;
+      }
+      p {
+        font-size: 1rem;
+        letter-spacing: 0.6em;
+        margin-right: -0.6em;
+      }
+      h1 {
+        font-size: clamp(5rem, 24vw, 16rem);
+        font-weight: 900;
+        line-height: 1;
+      }
+      a {
+        margin-top: 1rem;
+        padding: 1rem 2rem;
+        border: 2px solid #fff;
+        border-radius: 99px;
+        color: #fff;
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition:
+          background-color 0.2s ease,
+          color 0.2s ease,
+          transform 0.16s cubic-bezier(0.23, 1, 0.32, 1);
+      }
+      a:active {
+        transform: scale(0.97);
+      }
+      a:focus-visible {
+        outline: 2px solid #fff;
+        outline-offset: 4px;
+      }
+      @media (hover: hover) and (pointer: fine) {
+        a:hover {
+          background: #fff;
+          color: #000;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        a {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <p>ERROR</p>
+    <h1>404</h1>
+    <a href="/">Take me home</a>
+  </body>
 </html>
