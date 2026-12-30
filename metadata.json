@@ -1,0 +1,6 @@
+{
+  "name": "SLOWRAT",
+  "description": "Strategy, design, and code. We make brands and websites for companies ready to be taken seriously.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

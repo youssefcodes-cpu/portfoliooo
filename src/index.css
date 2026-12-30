@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bone: #eae6dc;
+  --color-ink: #201d18;
+  --color-ink-muted: #3d3932;
+  --color-ink-soft: #2a242c;
+  --color-bubblegum: #f66cf0;
+  --color-bubblegum-deep: #d649ce;
+  --color-netcraft-navy: #1a1b3c;
+  --color-netcraft-royal: #0f368d;
+  --color-netcraft-deep: #141936;
+  --color-netcraft-cream: #fbfed9;
+  --color-netcraft-coral: #f25341;
+  --color-backdrop-sky: #a0b4c7;
+  --color-backdrop-mid: #ca9e94;
+  --color-backdrop-orange: #f9633f;
+  --color-backdrop-red: #fc3c20;
+
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-bone);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-bone);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+
+  html[dir="rtl"] body,
+  html[dir="rtl"] .font-sans,
+  html[dir="rtl"] .font-serif {
+    font-family: "IBM Plex Sans Arabic", var(--font-sans);
+  }
+
+  html[dir="rtl"] h1 {
+    letter-spacing: 0 !important;
+    line-height: 1.18 !important;
+  }
+
+  ::selection {
+    background-color: var(--color-bubblegum);
+    color: var(--color-ink);
+  }
+}
+
+.monitor-perspective {
+  perspective: 1100px;
+}
+
+.monitor-frame {
+  transform: rotateY(-12deg) rotateX(2deg) rotateZ(-2.5deg);
+  transform-style: preserve-3d;
+}
